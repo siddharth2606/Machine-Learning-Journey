@@ -1,0 +1,38 @@
+GIT INIT.............................
+//Current folder ko Git repository bana deta hai.
+git init
+example-----
+cd myproject
+git init
+
+GIT ADD...............................
+//Saari modified/new files ko Staging Area mein bhej deta hai.
+git add . 
+
+(.) ka mean -- current folder ki sab file ko add karna hai 
+git add index.html -- onlu specific file ho hi add karna 
+
+GIT COMMIT..............................
+//Staged files ka permanent snapshot save karta hai.
+git commit -m "inital commit"
+(-m) ka mean -- message
+
+GIT PUSH .................................
+//Local commits ko GitHub par upload karta hai.
+git push origin main 
+origin -- github repository
+main -- branch 
+if branch is master -----
+git push origin main 
+
+//Pehli baar GitHub se connect karna
+//Agar first time project upload kar rahe ho:
+git remote add origin https://github.com/USERNAME/REPOSITORY.git
+
+//Complete Flow (New Project)
+git init
+git add .
+git commit -m "Initial Commit"
+git branch -M main
+git remote add origin https://github.com/USERNAME/REPOSITORY.git
+git push -u origin main
